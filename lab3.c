@@ -1,0 +1,12 @@
+#include<stdio.h>
+int main()
+{
+char upper,lower;
+printf("enter the character in upper case");
+scanf("%c",&upper);
+lower=upper+32;
+{
+printf("character in lower case is:%c",lower);
+return 0;
+}
+}
